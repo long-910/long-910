@@ -204,16 +204,16 @@ root@kali:~# _
 ### ⚡ 近期动态
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-2. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-7100582686) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-3. 🎉 Merged PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-4. 💪 Opened PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-5. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-6720656531) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-6. 🎉 Merged PR [#54](https://github.com/long-910/vscode-claude-status/pull/54) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-7. ❌ Closed PR [#24](https://github.com/long-910/vscode-claude-status/pull/24) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-8. ❌ Closed PR [#25](https://github.com/long-910/vscode-claude-status/pull/25) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-9. ❌ Closed PR [#37](https://github.com/long-910/vscode-claude-status/pull/37) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-10. ❌ Closed PR [#38](https://github.com/long-910/vscode-claude-status/pull/38) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+1. 🎉 Merged PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+2. 💪 Opened PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+3. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-7100582686) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+4. 🎉 Merged PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+5. 💪 Opened PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+6. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-6720656531) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+7. 🎉 Merged PR [#54](https://github.com/long-910/vscode-claude-status/pull/54) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+8. ❌ Closed PR [#24](https://github.com/long-910/vscode-claude-status/pull/24) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+9. ❌ Closed PR [#25](https://github.com/long-910/vscode-claude-status/pull/25) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+10. ❌ Closed PR [#37](https://github.com/long-910/vscode-claude-status/pull/37) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
 <!--END_SECTION:activity-->
 
 ---
