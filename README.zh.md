@@ -240,9 +240,7 @@ root@kali:~# _
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     58 mins               ████████████████████████    97.15 %
-JavaScript   0 secs                                            01.58 %
-JSON         0 secs                                            01.27 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
