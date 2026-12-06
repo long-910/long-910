@@ -240,7 +240,11 @@ root@kali:~# _
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Python        1 hr 4 mins           ██████████                  41.92 %
+Markdown      52 mins               █████████                   34.32 %
+JavaScript    9 mins                ██                          06.07 %
+CSS           7 mins                █                           05.09 %
+Docker        5 mins                █                           03.85 %
 ```
 
 <!--END_SECTION:waka-->
