@@ -121,6 +121,20 @@ long-910@automotive:~$ _
 
 ---
 
+### 🏅 資格・認定
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-light.svg" />
+  <img alt="Certifications: CEH Master, CEH, Google Cybersecurity Professional Certificate, GitHub Copilot, HSK Level 6" src="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
 ### 🔐 HackTheBox
 
 <table>
