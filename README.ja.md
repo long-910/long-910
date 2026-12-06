@@ -144,8 +144,8 @@ long-910@automotive:~$ _
       <sub><b>GitHub Copilot (GH-300)</b><br/>Microsoft · 2026.11</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/HSK-Level_6-0B8A3E?style=for-the-badge" alt="HSK Level 6" /><br/>
-      <sub><b>HSK 6級</b><br/>漢弁 · 2012.06</sub>
+      <a href="https://www.chinesetest.cn/HSK" title="ロゴ出典: www.chinesetest.cn"><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/hsk.png" height="110" alt="HSK" /></a><br/>
+      <sub><b>HSK 6級</b><br/>漢弁 · 2012.06<br/><sup>ロゴ出典: www.chinesetest.cn</sup></sub>
     </td>
   </tr>
 </table>
