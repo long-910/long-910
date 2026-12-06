@@ -121,6 +121,39 @@ long-910@automotive:~$ _
 
 ---
 
+### 🏅 Certifications
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=xIv5AwIxunpFrYBkXLR1/+zNf1rIk1LXRm84BjbDk2s="><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/ceh-master.png" height="110" alt="C|EH Master" /></a><br/>
+      <sub><b>Certified Ethical Hacker (Master)</b><br/>EC-Council · 2026.08</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=L+shJ4e6trcrWZUU+vWqLlim2fZMt2PcEneWsVIbO0Q="><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/ceh.gif" height="110" alt="C|EH" /></a><br/>
+      <sub><b>Certified Ethical Hacker</b><br/>EC-Council · 2026.06</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/d384d3e3-d49e-4eee-a33d-73be2fbd461b/public_url"><img src="https://images.credly.com/size/340x340/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob" height="110" alt="Google Cybersecurity Professional Certificate" /></a><br/>
+      <sub><b>Google Cybersecurity<br/>Professional Certificate</b><br/>Google · Coursera · 2026.04</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://learn.microsoft.com/en-us/users/85825176/credentials/b693edabe0e3d3b1"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg" height="110" alt="GitHub Copilot (GH-300)" /></a><br/>
+      <sub><b>GitHub Copilot (GH-300)</b><br/>Microsoft · 2026.11</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.chinesetest.cn/HSK" title="Logo source: www.chinesetest.cn"><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/hsk.png" height="110" alt="HSK" /></a><br/>
+      <sub><b>HSK Level 6</b><br/>Hanban · 2012.06<br/><sup>Logo source: www.chinesetest.cn</sup></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
 ### 🔐 HackTheBox
 
 <table>
