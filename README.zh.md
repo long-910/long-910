@@ -128,11 +128,11 @@ long-910@automotive:~$ _
 <table>
   <tr>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/C%7CEH_Master-C8102E?style=for-the-badge" alt="C|EH Master" /><br/>
+      <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=xIv5AwIxunpFrYBkXLR1/+zNf1rIk1LXRm84BjbDk2s="><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/ceh-master.png" height="110" alt="C|EH Master" /></a><br/>
       <sub><b>Certified Ethical Hacker (Master)</b><br/>EC-Council · 2026.08</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/C%7CEH-C8102E?style=for-the-badge" alt="C|EH" /><br/>
+      <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=L+shJ4e6trcrWZUU+vWqLlim2fZMt2PcEneWsVIbO0Q="><img src="https://raw.githubusercontent.com/long-910/long-910/main/assets/badges/ceh.gif" height="110" alt="C|EH" /></a><br/>
       <sub><b>Certified Ethical Hacker</b><br/>EC-Council · 2026.06</sub>
     </td>
     <td align="center" width="20%">
