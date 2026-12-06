@@ -125,11 +125,30 @@ long-910@automotive:~$ _
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-light.svg" />
-  <img alt="Certifications: CEH Master, CEH, Google Cybersecurity Professional Certificate, GitHub Copilot, HSK Level 6" src="https://raw.githubusercontent.com/long-910/long-910/main/assets/certifications-dark.svg" width="100%" />
-</picture>
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/C%7CEH_Master-C8102E?style=for-the-badge" alt="C|EH Master" /><br/>
+      <sub><b>Certified Ethical Hacker (Master)</b><br/>EC-Council · 2026.08</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/C%7CEH-C8102E?style=for-the-badge" alt="C|EH" /><br/>
+      <sub><b>Certified Ethical Hacker</b><br/>EC-Council · 2026.06</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://www.credly.com/badges/d384d3e3-d49e-4eee-a33d-73be2fbd461b/public_url"><img src="https://images.credly.com/size/340x340/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob" height="110" alt="Google Cybersecurity Professional Certificate" /></a><br/>
+      <sub><b>Google Cybersecurity<br/>Professional Certificate</b><br/>Google · Coursera · 2026.04</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://learn.microsoft.com/zh-cn/users/85825176/credentials/b693edabe0e3d3b1"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg" height="110" alt="GitHub Copilot (GH-300)" /></a><br/>
+      <sub><b>GitHub Copilot (GH-300)</b><br/>Microsoft · 2026.11</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://img.shields.io/badge/HSK-Level_6-0B8A3E?style=for-the-badge" alt="HSK Level 6" /><br/>
+      <sub><b>HSK 六级</b><br/>汉办 · 2012.06</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
 
