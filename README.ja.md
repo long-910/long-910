@@ -237,16 +237,16 @@ root@kali:~# _
 ### ⚡ 最近のアクティビティ
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/long-910/long-910/pull/16) in [long-910/long-910](https://github.com/long-910/long-910)
-2. 💪 Opened PR [#16](https://github.com/long-910/long-910/pull/16) in [long-910/long-910](https://github.com/long-910/long-910)
-3. 💪 Opened PR [#64](https://github.com/long-910/vscode-claude-status/pull/64) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-4. 🎉 Merged PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-5. 💪 Opened PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-6. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-7100582686) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-7. 🎉 Merged PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-8. 💪 Opened PR [#61](https://github.com/long-910/vscode-claude-status/pull/61) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-9. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-6720656531) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
-10. ❌ Closed PR [#37](https://github.com/long-910/vscode-claude-status/pull/37) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+1. 🎉 Merged PR [#54](https://github.com/long-910/zenn_dev/pull/54) in [long-910/zenn_dev](https://github.com/long-910/zenn_dev)
+2. 💪 Opened PR [#54](https://github.com/long-910/zenn_dev/pull/54) in [long-910/zenn_dev](https://github.com/long-910/zenn_dev)
+3. 🎉 Merged PR [#53](https://github.com/long-910/zenn_dev/pull/53) in [long-910/zenn_dev](https://github.com/long-910/zenn_dev)
+4. 💪 Opened PR [#53](https://github.com/long-910/zenn_dev/pull/53) in [long-910/zenn_dev](https://github.com/long-910/zenn_dev)
+5. 🎉 Merged PR [#16](https://github.com/long-910/long-910/pull/16) in [long-910/long-910](https://github.com/long-910/long-910)
+6. 💪 Opened PR [#16](https://github.com/long-910/long-910/pull/16) in [long-910/long-910](https://github.com/long-910/long-910)
+7. 💪 Opened PR [#64](https://github.com/long-910/vscode-claude-status/pull/64) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+8. 🎉 Merged PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+9. 💪 Opened PR [#62](https://github.com/long-910/vscode-claude-status/pull/62) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
+10. 🗣 Commented on [#58](https://github.com/long-910/vscode-claude-status/pull/58#issuecomment-7100582686) in [long-910/vscode-claude-status](https://github.com/long-910/vscode-claude-status)
 <!--END_SECTION:activity-->
 
 ---
