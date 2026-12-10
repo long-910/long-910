@@ -166,14 +166,14 @@ root@kali:~# htb-cli profile --id 698457
 
   ┌─[ HackTheBox :: 910long ]
   │  Rank       : Hacker
-  │  Global     : #846
+  │  Global     : #853
   │  Points     : 161
   │  Owns       : 34 user / 32 system
   │  Bloods     : 0 user / 0 system
   │  Respect    : 1
   │  Progress   : 33.33% -> Pro Hacker
   │  Country    : Japan
-  └─ synced 2026-12-09 18:35 UTC
+  └─ synced 2026-12-10 20:26 UTC
 
 root@kali:~# _
 ```
