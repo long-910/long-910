@@ -237,16 +237,16 @@ root@kali:~# _
 ### ⚡ 最近のアクティビティ
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#25](https://github.com/long-910/long-910.github.io/pull/25) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-2. 💪 Opened PR [#25](https://github.com/long-910/long-910.github.io/pull/25) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-3. 🎉 Merged PR [#22](https://github.com/long-910/long-910.github.io/pull/22) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-4. 💪 Opened PR [#22](https://github.com/long-910/long-910.github.io/pull/22) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-5. 🎉 Merged PR [#21](https://github.com/long-910/long-910.github.io/pull/21) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-6. 💪 Opened PR [#21](https://github.com/long-910/long-910.github.io/pull/21) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-7. 🎉 Merged PR [#17](https://github.com/long-910/long-910/pull/17) in [long-910/long-910](https://github.com/long-910/long-910)
-8. 💪 Opened PR [#17](https://github.com/long-910/long-910/pull/17) in [long-910/long-910](https://github.com/long-910/long-910)
-9. 🎉 Merged PR [#20](https://github.com/long-910/long-910.github.io/pull/20) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-10. 💪 Opened PR [#20](https://github.com/long-910/long-910.github.io/pull/20) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+1. 🎉 Merged PR [#26](https://github.com/long-910/long-910.github.io/pull/26) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+2. ❌ Closed PR [#24](https://github.com/long-910/long-910.github.io/pull/24) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+3. ❌ Closed PR [#23](https://github.com/long-910/long-910.github.io/pull/23) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+4. 💪 Opened PR [#26](https://github.com/long-910/long-910.github.io/pull/26) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+5. 🎉 Merged PR [#25](https://github.com/long-910/long-910.github.io/pull/25) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+6. 💪 Opened PR [#25](https://github.com/long-910/long-910.github.io/pull/25) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+7. 🎉 Merged PR [#22](https://github.com/long-910/long-910.github.io/pull/22) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+8. 💪 Opened PR [#22](https://github.com/long-910/long-910.github.io/pull/22) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+9. 🎉 Merged PR [#21](https://github.com/long-910/long-910.github.io/pull/21) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+10. 💪 Opened PR [#21](https://github.com/long-910/long-910.github.io/pull/21) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
 <!--END_SECTION:activity-->
 
 ---
