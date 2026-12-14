@@ -273,7 +273,10 @@ root@kali:~# _
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Markdown   52 mins               ████████████████            63.45 %
+OpenSCAD   24 mins               ███████                     29.02 %
+JSON       6 mins                ██                          07.48 %
+Python     0 secs                                            00.05 %
 ```
 
 <!--END_SECTION:waka-->
