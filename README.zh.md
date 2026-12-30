@@ -273,9 +273,7 @@ root@kali:~# _
 <!--START_SECTION:waka-->
 
 ```txt
-HTML       14 mins               ████████████                46.83 %
-Markdown   12 mins               ██████████                  41.45 %
-Docker     3 mins                ███                         11.72 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
