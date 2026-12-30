@@ -173,7 +173,7 @@ root@kali:~# htb-cli profile --id 698457
   │  Respect    : 1
   │  Progress   : 27.31% -> Pro Hacker
   │  Country    : Japan
-  └─ synced 2026-12-29 13:13 UTC
+  └─ synced 2026-12-30 12:26 UTC
 
 root@kali:~# _
 ```
