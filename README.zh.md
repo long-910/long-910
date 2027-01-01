@@ -237,16 +237,16 @@ root@kali:~# _
 ### ⚡ 近期动态
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/long-910/vscode-htb-companion/pull/8) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
-2. 🎉 Merged PR [#10](https://github.com/long-910/vscode-htb-companion/pull/10) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
-3. 🎉 Merged PR [#46](https://github.com/long-910/long-910.github.io/pull/46) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-4. 💪 Opened PR [#46](https://github.com/long-910/long-910.github.io/pull/46) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
-5. 💪 Opened PR [#10](https://github.com/long-910/vscode-htb-companion/pull/10) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
-6. 🎉 Merged PR [#9](https://github.com/long-910/vscode-htb-companion/pull/9) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
-7. 💪 Opened PR [#9](https://github.com/long-910/vscode-htb-companion/pull/9) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
-8. 🎉 Merged PR [#6](https://github.com/long-910/chrome-reclip/pull/6) in [long-910/chrome-reclip](https://github.com/long-910/chrome-reclip)
-9. 💪 Opened PR [#6](https://github.com/long-910/chrome-reclip/pull/6) in [long-910/chrome-reclip](https://github.com/long-910/chrome-reclip)
-10. 🎉 Merged PR [#5](https://github.com/long-910/chrome-reclip/pull/5) in [long-910/chrome-reclip](https://github.com/long-910/chrome-reclip)
+1. ❌ Closed PR [#1](https://github.com/long-910/libpng/pull/1) in [long-910/libpng](https://github.com/long-910/libpng)
+2. 🗣 Commented on [#1](https://github.com/long-910/libpng/pull/1#issuecomment-8253807639) in [long-910/libpng](https://github.com/long-910/libpng)
+3. 💪 Opened PR [#1](https://github.com/long-910/libpng/pull/1) in [long-910/libpng](https://github.com/long-910/libpng)
+4. 🎉 Merged PR [#8](https://github.com/long-910/vscode-htb-companion/pull/8) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
+5. 🎉 Merged PR [#10](https://github.com/long-910/vscode-htb-companion/pull/10) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
+6. 🎉 Merged PR [#46](https://github.com/long-910/long-910.github.io/pull/46) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+7. 💪 Opened PR [#46](https://github.com/long-910/long-910.github.io/pull/46) in [long-910/long-910.github.io](https://github.com/long-910/long-910.github.io)
+8. 💪 Opened PR [#10](https://github.com/long-910/vscode-htb-companion/pull/10) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
+9. 🎉 Merged PR [#9](https://github.com/long-910/vscode-htb-companion/pull/9) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
+10. 💪 Opened PR [#9](https://github.com/long-910/vscode-htb-companion/pull/9) in [long-910/vscode-htb-companion](https://github.com/long-910/vscode-htb-companion)
 <!--END_SECTION:activity-->
 
 ---
